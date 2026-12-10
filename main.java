@@ -2,5 +2,6 @@ import java.util.*;
 public class SchoolManagementSystem
 {
   public static void main(String args[])
-    
-  {System.ouy.prinyln("hello owiad");
+    System.out.println("Hello from AbuBakar")
+    System.ouy.println("hello owiad");
+}
