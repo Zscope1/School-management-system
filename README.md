@@ -1,96 +1,122 @@
-School Management System
+# School Management System
 
-A terminal-based school management system written in Java, in a single file (Main.java). It has three roles (Student, Teacher and Admin) and stores all data in plain text files, so it needs no database and no external libraries.
+A console-based School Management System developed in Java as a
+four-member group project. The application provides separate access for
+Students, Teachers, and Admins, with records stored in local text files.
 
-Features
-Student
-Log in with class, roll number and PIN
-View assigned subjects
-View results with total, percentage and grade
-Check fee status
-Read the notice board
-Change PIN
-Teacher
-Log in with teacher ID and PIN
-View own profile (ID, name, subjects)
-Look up students by class and roll number
-Check student marks
-Update marks (only for subjects the teacher teaches)
-Post notices
-View own salary and payment status
-Change PIN
-Admin
-Log in with admin ID and PIN
-Add students (with subjects, PIN and fee amount)
-Add teachers (with subjects, salary and PIN)
-Fees: view a student's fee, list unpaid fees, mark fees as paid, see total received and pending
-Salaries: view a teacher's salary, list unpaid salaries, mark salaries as paid, see total paid and pending
-Profit/loss overview (fees received minus salaries paid)
-Post notices
-Change PIN
-Requirements
-Java JDK 8 or newer
-How to Run
-bash
-javac Main.java
-java Main
+## Features
 
-On the first run the program creates a data/ folder next to where you run it, filled with sample records.
+### Student
 
-Sample Login Credentials
-Role	ID / Roll	PIN	Notes
-Student	101	1111	Ali Khan, Class 9
-Student	102	2222	Sara Ahmed, Class 9
-Student	201	3333	Usman Raza, Class 10
-Teacher	T1	1234	Mr. Hamza (Math, Physics)
-Teacher	T2	5678	Ms. Ayesha (English, Chemistry)
-Admin	A1	9999	Principal Malik
+-   Log in using roll number, class, and PIN.
+-   View assigned subjects and examination results.
+-   View school notices.
+-   Change personal PIN.
 
-Students must select their own class before logging in. Each login allows 3 attempts. Enter 0 at any ID prompt to go back.
+### Teacher
 
-Data Files
+-   Log in using teacher ID and PIN.
+-   Search for students by class and roll number.
+-   View student profiles, subjects, and marks.
+-   Add or update marks (0--100).
+-   Post notices and change personal PIN.
 
-All files are in the data/ folder, one record per line, with fields separated by commas.
+### Admin
 
-File	Format
-students.txt	roll,name,contact,class,pin
-subjects.txt	roll,subject1;subject2;subject3
-results.txt	roll,subject,marks
-fees.txt	roll,amount,status (PAID or UNPAID)
-teachers.txt	id,name,subject1;subject2,salary,salaryStatus,pin
-admins.txt	id,name,pin
-notices.txt	postedBy,notice text
+-   Log in using admin ID and PIN.
+-   Add new student and teacher records.
+-   Assign classes and subjects to students.
+-   Add school notices and change personal PIN.
 
-To reset the system to its sample data, delete the data/ folder and run the program again.
+## Project Structure
 
-Grading Scale
-Percentage	Grade
-80 and above	A
-70 to 79	B
-60 to 69	C
-50 to 59	D
-Below 50	F
+``` text
+School-Management-System/
+│
+├── Main.java
+└── data/
+    ├── admins.txt
+    ├── notices.txt
+    ├── results.txt
+    ├── students.txt
+    ├── subjects.txt
+    └── teachers.txt
+```
 
-Each subject is marked out of 100. The percentage is the average across all subjects that have marks.
+`Main.java` contains the application code. The `data` folder stores the
+records used by the program. Keep this folder in the project directory
+when running the application.
 
-Code Structure
+## Data Storage
 
-Main.java is organised into sections:
+The system uses text files for permanent local storage. Each record is
+stored on a separate line, with fields separated by commas. Multiple
+subjects in a record are separated by semicolons.
 
-File helpers: read, write, append, find and update records; first-run setup
-Input and utilities: validated input, PIN and ID checks, grading
-Shared methods: login, change PIN, notices, subjects, results, fee status
-Student side
-Teacher side
-Admin side: user management, fees, salaries, profit
-Main: the top-level menu loop
-Validation Rules
-Roll numbers and IDs cannot be empty, 0, or contain spaces, commas or semicolons
-PINs must be exactly 4 digits
-Commas and semicolons are removed from names, contacts, subjects and notices so they cannot break the file format
-Marks must be 0 to 100
-Limitations
-PINs are stored in plain text, so this is a learning project and not suitable for real school data
-Data files are edited directly, with no locking, so only one instance should run at a time
-Class list is fixed to Class 6 to Class 10 (change the CLASSES array in the code to adjust it)
-Fees and salaries are single amounts per person, with no payment history
+  File             Stored information
+  ---------------- --------------------------------------------
+  `students.txt`   Roll number, name, contact, class, PIN
+  `subjects.txt`   Student roll number and assigned subjects
+  `results.txt`    Student roll number, subject, marks
+  `teachers.txt`   Teacher ID, name, subjects, PIN
+  `admins.txt`     Admin ID, name, PIN
+  `notices.txt`    Name of the person posting and notice text
+
+The program reads records using `Scanner` and writes or updates them
+using `FileOutputStream` and `PrintStream`.
+
+## Technologies Used
+
+-   **Language:** Java
+-   **Input:** Console / terminal
+-   **Storage:** Local text files
+-   **Java libraries:** `java.io` and `java.util`
+
+## How to Run
+
+1.  Install the Java Development Kit (JDK).
+
+2.  Open a terminal in the project directory (the directory containing
+    `Main.java`).
+
+3.  Compile the program:
+
+    ``` bash
+    javac Main.java
+    ```
+
+4.  Run the application:
+
+    ``` bash
+    java Main
+    ```
+
+5.  Select Student, Teacher, or Admin from the main menu and follow the
+    prompts.
+
+**Important:** Keep the `data` folder alongside `Main.java`. The
+application uses relative file paths and expects the data files to be
+inside this folder.
+
+## Project Notes
+
+-   The application supports Classes 6 to 10.
+-   Login is limited to three attempts.
+-   Student and teacher PINs must contain exactly four digits.
+-   Marks are accepted from 0 to 100.
+-   PINs and records are stored as plain text. This project is intended
+    for educational use, not production deployment.
+
+## Group Project
+
+**Project:** School Management System\
+**Team size:** 4 members\
+**Course:** \[Course Name\]\
+**Institution:** \[Institution Name\]
+
+### Team Members
+
+1.  \[Member 1 -- Name / Roll Number\]
+2.  \[Member 2 -- Name / Roll Number\]
+3.  \[Member 3 -- Name / Roll Number\]
+4.  \[Member 4 -- Name / Roll Number\]
