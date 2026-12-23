@@ -111,8 +111,8 @@ inside this folder.
 
 **Project:** School Management System\
 **Team size:** 4 members\
-**Course:** \[Course Name\]\
-**Institution:** \[Institution Name\]
+**Course:** \[PROGRAMMING FUNDAMENTALS]\
+**Institution:** \[COMSATS UNIVERRSITY ISLAMABAD\]
 
 ### Team Members
 
