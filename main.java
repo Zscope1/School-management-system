@@ -1,6 +1,3 @@
-import java.io.*;
-import java.util.*;
-
 /*
  * SCHOOL MANAGEMENT SYSTEM (terminal based, single file)
  * Roles: Student, Teacher, Admin
@@ -17,6 +14,15 @@ import java.util.*;
  * Writing files uses FileOutputStream + PrintStream.
  * Reading files uses Scanner on a File.
  */
+
+import java.io.File;
+import java.io.FileNotFoundException;
+import java.io.FileOutputStream;
+import java.io.PrintStream;
+import java.util.ArrayList;
+import java.util.Scanner;
+
+
 public class Main {
 
     // ================= FILE NAMES AND SETTINGS =================
