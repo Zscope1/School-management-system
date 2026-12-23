@@ -116,7 +116,7 @@ inside this folder.
 
 ### Team Members
 
-1.  \[Member 1 -- Name / Roll Number\]
-2.  \[Member 2 -- Name / Roll Number\]
-3.  \[Member 3 -- Name / Roll Number\]
-4.  \[Member 4 -- Name / Roll Number\]
+1.  \[MUHAMMAD AHMED JAWED]
+2.  \[OWAID MUHAMMAD\]
+3.  \[MUHAMMAD HAYYAN\]
+4.  \[MOEEZ AHMAD\]
