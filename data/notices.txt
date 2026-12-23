@@ -1,0 +1,2 @@
+Admin,Welcome to the new school management system.
+Mr. Hamza,Math test for Class 9 on Monday.
