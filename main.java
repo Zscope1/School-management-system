@@ -204,7 +204,7 @@ public class Main {
             }
             System.out.println("Wrong " + idLabel + " or PIN. Attempts left: " + (MAX_ATTEMPTS - attempt));
         }
-        System.out.println("Too many wrong attempts.");
+        System.out.println("Too many wrong attempts.\nAccess Denied.");
         return null;
     }
 
