@@ -1,2 +1,5 @@
 Admin,Welcome to the new school management system.
 Mr. Hamza,Math test for Class 9 on Monday.
+Ms. Ayesha,Chemistry lab manual must be submitted by Wednesday.
+Mr. Bilal,Computer practical exam for Class 10 starts next week.
+Admin,Parent-Teacher Meeting is scheduled for Saturday at 10 AM.

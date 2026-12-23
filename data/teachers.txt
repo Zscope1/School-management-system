@@ -1,2 +1,5 @@
-T1,Mr. Hamza,Math;Physics,1234
+T1,Mr. Anayat,Math;Physics,1234
 T2,Ms. Ayesha,English;Chemistry,5678
+T3,Mr. Bilal,Computer;Math,2345
+T4,Ms. Sana,Biology;Chemistry;Science,3456
+T5,Mr. Usman,Urdu;Islamiyat;History,4567
